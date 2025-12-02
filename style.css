@@ -1,0 +1,182 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: gilroy ;
+    color: black;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+
+}
+
+body{
+    overflow-x: hidden;
+}
+.section1{
+    height: 100%;
+    width: 100%;
+    /* background-color: antiquewhite; */
+
+    position: relative;
+}
+
+nav{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 40px  50px;
+
+}
+
+.part2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+nav h1{
+    font-size: 50px;
+}
+
+nav h4{
+    font-size: 30px;
+    font-weight: 500;
+}
+
+nav button{
+    padding:15px 25px ;
+    font-size:30px;
+    border-radius: 5px;
+    border:1px solid black;
+    font-weight: 600;
+    background-color: transparent;
+
+
+}
+
+nav h1 i{
+    rotate:45deg ;
+    display: inline-block;
+    
+}
+
+.center{
+    padding: 70px 70px;
+    height: 80%;
+    width: 100%;
+    display: flex;
+}
+
+.center-part1{
+   
+    height: 100%;
+    width: 44%;
+  
+}
+
+
+
+
+.center-part1 h1{
+    font-size: 100px;
+    
+    line-height: 1.2;
+    
+}
+
+.center-part1 p{
+    font-size: 30px;
+    width: 95%;
+    margin-top: 40px;
+    margin-bottom: 25px;
+}
+
+.center-part1 button{
+    background-color: black;
+    color: azure;
+    border-radius: 10px;
+    padding: 22px 40px;
+    font-size: 25px;
+    font-weight: 600;
+    border: none;
+}
+
+.center-part2{
+
+    height: 100%;
+    width: 56%;
+    position: relative;
+  
+}
+
+.center-part2 img{
+    height: 100%;
+    position: absolute;
+    right: 0;
+}
+
+.section1bottom{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 120px;
+}
+
+.section1bottom img{
+    height: 60px;
+    margin-bottom: 120px;
+}
+
+.services{
+    margin-top: 120px;
+    background-color: rgba(137, 43, 226, 0.628);
+    padding: 30px 120px ;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 30px;
+}
+
+.services h3{
+    background-color: rgba(211, 130, 208, 0.731);
+    font-weight: 500;
+    padding: 10px 10px;
+    border-radius: 5px;
+    font-size: 60px;
+}
+
+.services p{
+    width: 40%;
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.container{
+    height: 85%;
+    width: 100%;
+    padding: 40px 120px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px; /* Add gap between boxes */
+}
+.elem{
+    padding: 70px;
+    flex-shrink: 0;
+    height: 400px;
+    width: 45%;
+    border: 2px solid black;
+    border-radius: 30px; /* Fix unit to px */
+    box-shadow: 0px 15px 0px gray;
+}
+
+.elem  h2{
+    font-size: 50px;
+    background-color:rgba(211, 130, 208, 0.731);
+    border-radius: 20px;
+    padding: 15px;
+}
